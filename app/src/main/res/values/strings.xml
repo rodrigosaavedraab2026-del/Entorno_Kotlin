@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">EntornoKotlin</string>
+    <string name="task_hint">Escribe una nueva tarea</string>
+    <string name="add_button_text">Agregar</string>
+</resources>
